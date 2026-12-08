@@ -1,0 +1,8 @@
+target/
+credentials.json
+tokens/
+config/app.properties
+data/
+*.db
+.idea/
+dependency-reduced-pom.xml

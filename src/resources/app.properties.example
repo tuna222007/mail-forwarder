@@ -1,0 +1,10 @@
+# Danh sach email nhan: cach nhau bang dau phay. Tool gui bang BCC.
+forward.recipients=nhan1@example.com,nhan2@example.com
+# Polling interval (seconds)
+poll.interval.seconds=60
+# Gmail query: lay mail moi trong 7 ngay, bo spam/thung rac
+gmail.query=newer_than:7d -in:spam -in:trash
+# Ten file SQLite (duoc tao tu dong)
+database.file=data/mail-forwarder.db
+# Ten ung dung OAuth hien thi khi dang nhap
+oauth.application.name=Student Conduct Mail Forwarder
